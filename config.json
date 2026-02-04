@@ -1,0 +1,13 @@
+{
+  "intersection_name": "Main St & 5th Ave",
+  "gps_coordinates": [41.8781, -87.6298],
+  "camera_source": 0,
+  "confidence_threshold": 0.6,
+  "nms_threshold": 0.4,
+  "conflict_distance_threshold": 100,
+  "near_miss_distance_threshold": 50,
+  "output_dir": "./outputs",
+  "save_videos": true,
+  "save_events": true,
+  "visualization": true
+}

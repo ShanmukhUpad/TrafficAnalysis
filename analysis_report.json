@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-02-04T15:05:02.508477",
+  "data_summary": {
+    "total_detections": 0,
+    "total_conflicts": 0,
+    "date_range": {
+      "start": null,
+      "end": null
+    }
+  },
+  "detection_counts": {},
+  "conflict_severity": {},
+  "risk_score": null,
+  "recommendations": []
+}
